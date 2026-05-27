@@ -1,5 +1,4 @@
-import { test as base, expect } from '@playwright/test';
-import { ssoBypass, testUsers } from './fixtures/auth.fixture';
+import { test, expect, ssoBypass, testUsers } from './fixtures/auth.fixture';
 import { LoginPage } from './pages/LoginPage';
 import { DashboardPage } from './pages/DashboardPage';
 
